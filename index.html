@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Body Scent | น้ำหอมฉีดตัวและโรลออน เลือกกลิ่นตามอารมณ์</title>
+  <meta name="description" content="Body Scent กลิ่นหอมที่เข้ากับทุกจังหวะชีวิต เลือกน้ำหอมฉีดตัวและโรลออนตามอารมณ์ Fresh, Sweet, Confident, Romance ในราคาที่จับต้องได้">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ปรับเล็กน้อยเฉพาะหน้าแรก: hero เต็มจอ และจัดกึ่งกลาง -->
+  <style>
+    .hero--solo {
+      display: flex;
+      align-items: center;
+      min-height: calc(100vh - 81px);
+      min-height: calc(100svh - 81px);
+      padding: var(--s-6) 0;
+    }
+    .hero--solo .container {
+      display: block;
+      text-align: center;
+    }
+    .hero--solo h1 {
+      max-width: 22ch;
+      margin: 0 auto var(--s-4);
+      font-size: clamp(2rem, 4.6vw, 3.6rem);
+      line-height: 1.5;
+    }
+    .hero--solo .rule {
+      margin: 0 auto var(--s-4);
+    }
+    .mood-item .mood-line {
+      margin: var(--s-2) auto;
+    }
+    .mood-item .mood-dot {
+      margin: 0 0 var(--s-2);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">BODY SCENT</a>
+      <ul class="nav">
+        <li><a href="index.html" aria-current="page">หน้าแรก</a></li>
+        <li><a href="product.html">สินค้า</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero hero--solo">
+      <div class="container">
+        <h1>Body Scent กลิ่นหอมที่เข้ากับทุกจังหวะชีวิต ให้คุณเลือกฟีลที่ใช่ได้ในทุกวัน ในราคาที่จับต้องได้</h1>
+        <hr class="rule">
+        <a href="product.html" class="btn">ดูสินค้าทั้งหมด</a>
+      </div>
+    </section>
+
+    <!-- Moods -->
+    <section class="section section-cream" id="moods">
+      <div class="container">
+        <div class="section-head text-center">
+          <h2>เลือกกลิ่นตามอารมณ์</h2>
+          <hr class="rule">
+          <p>ทุกวันมีฟีลต่างกัน เลือกกลิ่นที่เข้ากับวันของคุณ</p>
+        </div>
+
+        <div class="mood-grid">
+
+          <a class="mood-item" href="product.html?mood=fresh" data-mood="fresh">
+            <span class="mood-dot" aria-hidden="true"></span>
+            <h3>สดชื่น (Fresh)</h3>
+            <hr class="mood-line">
+            <p>เปิดวันใหม่ด้วยความรู้สึกโปร่งโล่ง สะอาด และเบาสบายดุจสายลมยามเช้า ช่วยปลุกความตื่นตัวให้พร้อมรับทุกกิจกรรมตลอดวัน</p>
+          </a>
+
+          <a class="mood-item" href="product.html?mood=sweet" data-mood="sweet">
+            <span class="mood-dot" aria-hidden="true"></span>
+            <h3>หวานละมุน (Sweet)</h3>
+            <hr class="mood-line">
+            <p>กลิ่นหอมอ่อนโยนชวนผ่อนคลาย ให้ความรู้สึกอบอุ่นสบายใจเหมือนอ้อมกอดเบาๆ หวานละมุนแบบไม่เลี่ยน</p>
+          </a>
+
+          <a class="mood-item" href="product.html?mood=confident" data-mood="confident">
+            <span class="mood-dot" aria-hidden="true"></span>
+            <h3>มั่นใจ (Confident)</h3>
+            <hr class="mood-line">
+            <p>เสริมความสุขุม ดูดี สะอาดสะอ้าน และน่าเชื่อถือในทุกการพบปะ ช่วยให้คุณก้าวออกจากบ้านได้อย่างมั่นใจ</p>
+          </a>
+
+          <a class="mood-item" href="product.html?mood=romance" data-mood="romance">
+            <span class="mood-dot" aria-hidden="true"></span>
+            <h3>โรแมนติก (Romance)</h3>
+            <hr class="mood-line">
+            <p>มอบความอบอุ่นชวนค้นหาและน่าหลงใหล ด้วยความหวานที่มีมิติและเสน่ห์ลึกขึ้น ทิ้งความประทับใจให้ชวนจดจำ</p>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>
+        <div class="logo">BODY SCENT</div>
+        <p>น้ำหอมฉีดตัวและโรลออน<br>เลือกกลิ่นตามอารมณ์ในแต่ละวัน</p>
+      </div>
+      <ul class="nav">
+        <li><a href="index.html">หน้าแรก</a></li>
+        <li><a href="product.html">สินค้า</a></li>
+      </ul>
+      <div class="copyright">&copy; 2026 Body Scent. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
